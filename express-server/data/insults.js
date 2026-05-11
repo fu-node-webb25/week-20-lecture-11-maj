@@ -1,4 +1,4 @@
-export default insults = [
+export let array = [
     {
         id : 1,
         insult: "Thou art a boil, a plague sore, an embossed carbuncle.",
@@ -15,6 +15,24 @@ export default insults = [
         play: "As You Like It"
     }
 ];
+
+export let insults = [
+    {
+        id : 1,
+        insult: "Thou art a boil, a plague sore, an embossed carbuncle.",
+        play: "King Lear"
+    },
+    {
+        id : 2,
+        insult: "More of your conversation would infect my brain.",
+        play: "Coriolanus"
+    },
+    {
+        id : 3,
+        insult: "I do desire we may be better strangers.",
+        play: "As You Like It"
+    }
+]
 
 let test = [
     {
